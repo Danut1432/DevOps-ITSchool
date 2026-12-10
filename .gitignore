@@ -1,0 +1,8 @@
+backup/
+backups/
+*.log
+*.gz
+*.tar.gz
+*.tmp
+*.swp
+*~
